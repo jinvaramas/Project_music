@@ -1,7 +1,13 @@
+/* ============================================================
+   IMPORTS
+   ============================================================ */
 @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&family=Noto+Sans+Thai:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Thai:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TikTok+Sans:opsz,wght@12..36,300..900&family=Space+Grotesk:wght@300..700&family=Space+Mono:wght@400;700&display=swap');
 
 
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
 :root {
   --font-display: "Caesar Dressing", system-ui;
   --font-body:    "TikTok Sans", "Noto Sans Thai", sans-serif;
@@ -76,6 +82,10 @@ h1, h2, h3, h4 {
   color: var(--color-text-dark);
 }
 
+
+/* ============================================================
+   NAVBAR (top bar)
+   ============================================================ */
 .navbar {
   display: flex;
   align-items: center;
@@ -206,6 +216,10 @@ h1, h2, h3, h4 {
   box-shadow: 0 6px 20px rgba(248, 248, 250, 0.45);
 }
 
+
+/* ============================================================
+   HERO BANNER
+   ============================================================ */
 .flair-banner {
   position: relative;
   width: 100%;
@@ -232,7 +246,7 @@ h1, h2, h3, h4 {
 
 .flair-hero {
   position: absolute;
-  top: 32%;
+  top: 40%;
   left: 60%;
   z-index: 50;
   display: flex;
@@ -266,7 +280,7 @@ h1, h2, h3, h4 {
   letter-spacing: 0.18em;
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
   margin-left: 4rem;
-  margin-top: 3rem;
+  margin-top: 1rem;
 }
 
 .hero-desc1 {
@@ -301,6 +315,10 @@ h1, h2, h3, h4 {
   background-color: var(--color-bg);
 }
 
+
+/* ============================================================
+   CATEGORY NAV (secondary navbar)
+   ============================================================ */
 .navbar2 {
   display: flex;
   align-items: center;
@@ -347,6 +365,10 @@ h1, h2, h3, h4 {
   opacity: 0.7;
 }
 
+
+/* ============================================================
+   SELLING LIST 
+   ============================================================ */
 .txt-on-top {
   padding: var(--space-6) var(--sidebar) var(--space-4);
   background-color: var(--color-bg);
@@ -449,6 +471,10 @@ h1, h2, h3, h4 {
   to   { transform: translateX(-100%); }
 }
 
+
+/* ============================================================
+   DAILY FEED
+   ============================================================ */
 .daily-feed {
   margin: 0 var(--sidebar);
   background-color: var(--color-bg);
@@ -558,6 +584,10 @@ h1, h2, h3, h4 {
   max-width: 60ch;
 }
 
+
+/* ============================================================
+   RADIO SECTION
+   ============================================================ */
 .radio {
   margin: 0 var(--sidebar);
   display: flex;
@@ -716,6 +746,10 @@ h1, h2, h3, h4 {
   color: var(--color-text-muted);
 }
 
+
+/* ============================================================
+   GENRE & CATEGORY
+   ============================================================ */
 .genre-container {
   margin: 0 var(--sidebar);
   background: linear-gradient(160deg, #1a1a40 0%, var(--color-bg-darkalt) 100%);
@@ -810,6 +844,10 @@ h1, h2, h3, h4 {
   text-transform: uppercase;
 }
 
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
 .bottom-nav {
   margin: 0 var(--sidebar);
   padding: var(--space-6);
